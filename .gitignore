@@ -1,0 +1,79 @@
+# Compiled class files
+*.class
+target/
+build/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+*.iml
+*.iws
+*.ipr
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Maven
+log/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# SonarQube
+.sonar/
+sonar-project.properties
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+*.swp
+*.swo
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Unit test reports
+TEST-*.xml
+surefire-reports/
+test-results/
+
+# Code coverage
+jacoco.exec
+*.gcov
+*.gcno
+*.gcda
