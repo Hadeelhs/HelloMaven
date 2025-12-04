@@ -9,19 +9,6 @@ build/
 .settings/
 bin/
 
-# IntelliJ IDEA
-*.iml
-*.iws
-*.ipr
-.idea/
-
-# NetBeans
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
 # Maven
 log/
 pom.xml.tag
@@ -34,18 +21,13 @@ buildNumber.properties
 .mvn/timing.properties
 .mvn/wrapper/maven-wrapper.jar
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
 # Logs
 *.log
 logs/
+
+# OS files
+.DS_Store
+Thumbs.db
 
 # SonarQube
 .sonar/
@@ -54,26 +36,3 @@ sonar-project.properties
 # Temporary files
 *.tmp
 *.temp
-
-# System files
-*.swp
-*.swo
-
-# Package Files
-*.jar
-*.war
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# Unit test reports
-TEST-*.xml
-surefire-reports/
-test-results/
-
-# Code coverage
-jacoco.exec
-*.gcov
-*.gcno
-*.gcda
